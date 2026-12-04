@@ -1,5 +1,6 @@
 Itch.io link
-[https://mqkoy.itch.io/applied-game-physic](https://mqkoy.itch.io/applied-game-physic)
+[https://mqkoy.itch.io/applied-game-physic](https://mqkoy.itch.io/applied-game-physic) 
+(fullscreen button at lower right corner)
 
 CV link
 https://docs.google.com/document/d/1u4p2v5CvgpLdYVrAWq3yuNTek9_5JUiGwLhLpYtDe4s/edit?usp=sharing
